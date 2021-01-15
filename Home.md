@@ -5,3 +5,8 @@
 1. [[For Linux|how-to-build/linux]]
 2. [[For Mac|how-to-build/mac]]
 3. [[For Windows|how-to-build/windows]]
+
+## Other Resources
+
+1. [[Localization|localization_guide]]
+2. [[Full list of Linux Dependencies|dependencies-linux.md]]
