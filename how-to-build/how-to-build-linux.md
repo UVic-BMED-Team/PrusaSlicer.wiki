@@ -36,6 +36,8 @@ libudev-dev
 nlopt: Follow the instructions here to install and build nlopt https://github.com/stevengj/nlopt
 ```
 
+## Running CMake
+
 PrusaSlicer uses the CMake build system and requires several dependencies.
 The dependencies can be listed in `deps/deps-linux.cmake` and `deps/deps-unix-common.cmake`, although they don't necessarily need to be as recent
 as the versions listed - generally versions available on conservative Linux distros such as Debian stable or CentOS should suffice.
