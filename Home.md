@@ -9,4 +9,4 @@
 ## Other Resources
 
 1. [[Localization|localization_guide]]
-2. [[Full list of Linux Dependencies|dependencies-linux.md]]
+2. [[Full list of Linux Dependencies|dependencies-linux]]
