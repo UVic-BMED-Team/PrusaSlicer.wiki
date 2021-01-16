@@ -12,5 +12,5 @@
 
 ## Other Resources
 
-1. [[Localization|localization_guide]]
+1. [[Localization|localization-guide]]
 2. [[Full list of Linux Dependencies|dependencies-linux]]

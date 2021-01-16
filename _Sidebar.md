@@ -12,4 +12,4 @@
   - [[Linux|dependencies-linux]]
 
 # 4. Other
-  - [[Localization|localization_guide]]
+  - [[Localization|localization-guide]]
