@@ -5,8 +5,11 @@
   - [[Mac|how-to-build/mac]]
   - [[Windows|how-to-build/windows]]
 
-# 2. Dependencies
+# 2. Spec
+  - [[3MF|3mf-spec]]
+
+# 3. Dependencies
   - [[Linux|dependencies-linux]]
 
-# 3. Other
-- [[Localization|localization_guide]]
+# 4. Other
+  - [[Localization|localization_guide]]
