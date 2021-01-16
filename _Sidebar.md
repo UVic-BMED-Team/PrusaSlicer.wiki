@@ -6,4 +6,5 @@
 # 2. Dependencies
   1. [[Linux|dependencies-linux]]
 
+# 3. Other
 - [[Localization|localization_guide]]
