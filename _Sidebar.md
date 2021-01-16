@@ -1,10 +1,10 @@
 # 1. Build
-  1. [[Linux|how-to-build/linux]]
-  2. [[Mac|how-to-build/mac]]
-  3. [[Windows|how-to-build/windows]]
+  - [[Linux|how-to-build/linux]]
+  - [[Mac|how-to-build/mac]]
+  - [[Windows|how-to-build/windows]]
 
 # 2. Dependencies
-  1. [[Linux|dependencies-linux]]
+  - [[Linux|dependencies-linux]]
 
 # 3. Other
 - [[Localization|localization_guide]]
