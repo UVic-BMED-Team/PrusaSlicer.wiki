@@ -23,7 +23,7 @@ libcurl4-openssl-dev
 zlib1g-dev
 libpng-dev
 freeglut3-dev
-libcereal-dev
+libcereal-dev // If this errors but is installed run rm -rf * in the build directory and try again. Caching can make this fail if you've previously tried a build.
 libopenvdb-dev
 libcgal-dev
 libwxgtk3.0-gtk3-dev
