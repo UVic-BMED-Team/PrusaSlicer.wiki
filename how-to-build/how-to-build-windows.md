@@ -49,9 +49,11 @@ For example on 64 bits this would be `C:\local\destdir-64\usr\local`. The prefix
 When ready, open the relevant Visual Studio command line and `cd` into the directory with PrusaSlicer sources.
 Use these commands to prepare Visual Studio solution file:
 
-    mkdir build
-    cd build
-    cmake .. -G "Visual Studio 12 Win64" -DCMAKE_PREFIX_PATH="<insert prefix path here>"
+```
+mkdir build
+cd build
+cmake .. -G "Visual Studio 12 Win64" -DCMAKE_PREFIX_PATH="<insert prefix path here>"
+```
 
 Note that if you're building a 32-bit variant, you will need to change the `"Visual Studio 12 Win64"` to just `"Visual Studio 12"`.
 
@@ -79,7 +81,9 @@ There are several options for building from the command line:
 
 To build with msbuild, use the same CMake command as in previous paragraph and then build using
 
-    msbuild /m /P:Configuration=Release ALL_BUILD.vcxproj
+```
+msbuild /m /P:Configuration=Release ALL_BUILD.vcxproj
+```
 
 To build with Ninja or nmake, replace the `-G` option in the CMake call with `-G Ninja` or `-G "NMake Makefiles"` , respectively.
 Then use either `ninja` or `nmake` to start the build.
@@ -94,10 +98,12 @@ The dependencies package is built using CMake scripts inside the `deps` subdirec
 Open the preferred Visual Studio command line (64 or 32 bit variant) and `cd` into the directory with PrusaSlicer sources.
 Then `cd` into the `deps` directory and use these commands to build:
 
-    mkdir build
-    cd build
-    cmake .. -G "Visual Studio 12 Win64" -DDESTDIR="C:\local\destdir-custom"
-    msbuild /m ALL_BUILD.vcxproj
+```
+mkdir build
+cd build
+cmake .. -G "Visual Studio 12 Win64" -DDESTDIR="C:\local\destdir-custom"
+msbuild /m ALL_BUILD.vcxproj
+```
 
 You can also use the Visual Studio GUI or other generators as mentioned above.
 
@@ -112,7 +118,9 @@ Note that the build variant that you may choose using Visual Studio (i.e. _Relea
 The dependency build will by default build _both_ the _Release_ and _Debug_ variants regardless of what you choose in Visual Studio.
 You can disable building of the debug variant by passing the
 
-    -DDEP_DEBUG=OFF
+```
+-DDEP_DEBUG=OFF
+```
 
 option to CMake, this will only produce a _Release_ build.
 
@@ -124,45 +132,42 @@ intermediate files, which are not handled correctly by either `b2.exe` or possib
 
 # Noob guide (step by step)
 
-Install Visual Studio Community 2019 from
+1. Install Visual Studio Community 2019 from
 [visualstudio.microsoft.com/vs/](https://visualstudio.microsoft.com/vs/)
 Select all workload options for C++ 
 
-Install git for Windows from
+2. Install git for Windows from
 [gitforwindows.org](https://gitforwindows.org/)
 download and run the exe accepting all defaults
 
-download PrusaSlicer-master.zip from github
-I downloaded this to c:\PrusaSlicer and unzipped to c:\PrusaSlicer\PrusaSlicer-master\ so this will be my prefix for all my steps. Substitute your prefix.
+3. Download PrusaSlicer-master.zip from github
+    - I downloaded this to c:\PrusaSlicer and unzipped to c:\PrusaSlicer\PrusaSlicer-master\ so this will be my prefix for all my steps. Substitute your prefix.
 
-Go to the Windows Start Menu and Click on "Visual Studio 2019" folder, then select the ->"x64 Native Tools Command Prompt" to open a command window
+4. Go to the Windows Start Menu and Click on "Visual Studio 2019" folder, then select the ->"x64 Native Tools Command Prompt" to open a command window
 
+5. Run the following commands:
+
+```
 cd c:\PrusaSlicer\PrusaSlicer-master\deps
-
 mkdir build
-
 cd build
-
 cmake .. -G "Visual Studio 16 2019" -DDESTDIR="c:\PrusaSlicer\PrusaSlicer-master"
-
 msbuild /m ALL_BUILD.vcxproj // This took 13.5 minutes on my machine: core I7-7700K @ 4.2Ghz with 32GB main memory and 20min on a average laptop
-
 cd c:\PrusaSlicer\PrusaSlicer-master\
-
 mkdir build
-
 cd build
-
 cmake .. -G "Visual Studio 16 2019" -DCMAKE_PREFIX_PATH="c:\PrusaSlicer\PrusaSlicer-master\usr\local"
+```
 
-open Visual Studio for c++ development (VS asks this the first time you start it)
+6. Open Visual Studio for c++ development (VS asks this the first time you start it)
 
-Open->Project/Solution or File->Open->Project/Solution (depending on which dialog comes up first)
+7. Open->Project/Solution or File->Open->Project/Solution (depending on which dialog comes up first)
 
-click on c:\PrusaSlicer\PrusaSlicer-master\build\PrusaSlicer.sln
+8. Click on c:\PrusaSlicer\PrusaSlicer-master\build\PrusaSlicer.sln
 
-Debug->Start Debugging or Debug->Start Without debugging
-PrusaSlicer should start. You're up and running!
+9. Debug->Start Debugging or Debug->Start Without debugging
+
+10. PrusaSlicer should start. You're up and running!
 
 
 note: Thanks to @douggorgen for the original guide, as an answer for a issue 
