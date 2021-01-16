@@ -48,8 +48,8 @@ In a typical situation, one would open a command line, go to the PrusaSlicer sou
 `cd` into it and call:
 
 ```
-    cmake .. -DSLIC3R_GTK=3
-    make -jN
+cmake .. -DSLIC3R_GTK=3
+make -jN
 ```
 
 where `N` is the number of CPU cores available.
